@@ -1,0 +1,24 @@
+Execution test on MADE UP files (FOR EXECUTION ONLY). No number from them is recorded.
+
+1. the five scripts finish (default switches; includes the assertions in 04: each kept member's normalized commits average exactly 1 over weeks -11 to -1, every pre-period week inside both spans, pooled pairs equal the sum of their tools' units): passed
+2. weekly commits equal the distinct shas of the commit list (fork copies collapsed): passed
+3. sample steps: out-of-window autocomplete events and late starters dropped; the subscription rule applied only to autocomplete and GitHub Sync: passed
+4. no control used twice within a tool: passed
+5. each pair's pseudo-adoption week is the grid week of the adoption date one calendar year earlier: passed
+6. no control adopts the same tool in its treated window; the bot-scale account is never a control: passed
+7. each control is, at its turn in the processing order, an available eligible control with the smallest difference in pre-period commits (replayed from the raw files): passed
+8. each planted effect (Autocomplete, Sync, Async; bins 1-10, 11-20, 21-30) inside its 95 percent interval (fixed seed): passed
+9. cumulative rows equal the running sums of the weeks 21-30 coefficients, multipliers 1 plus the sum: passed
+10. pooled pairs equal the sum of the stacked tools' pairs (Sync: four tools; Async: two): passed
+11. every table written from made-up inputs carries the MADE UP header line: passed
+12. 04 and 05 finish with --span none --ssc none --async-control-obs treated: passed
+13. 03 finishes with other seeds (--order-seed 7 --tie-seed 8) and matches the same adopters: passed
+14. --paper: the printed Table 6 values give 30.2, 183.4 and 244.1 percent and 1.302, 2.834, 3.441: passed
+8b. weeks 21-30 planted effects inside their 95 percent intervals on two other made-up draws: failed
+15. coverage of the 95 percent interval of the weeks 21-30 coefficient, Autocomplete, over 40 made-up draws, lies in 0.88 to 1.00: passed
+15. coverage of the 95 percent interval of the weeks 21-30 coefficient, Sync Effect, over 40 made-up draws, lies in 0.88 to 1.00: passed
+15. coverage of the 95 percent interval of the weeks 21-30 coefficient, Async Effect, over 40 made-up draws, lies in 0.88 to 1.00: passed
+
+Note on 8b: it asks that all six intervals (three rows, two draws) cover the planted effect. With six independent
+95 percent intervals that fails about one time in four by chance alone. Check 15 (--coverage N: further draws,
+one interval per row and draw) is the test of coverage.

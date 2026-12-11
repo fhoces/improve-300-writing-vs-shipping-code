@@ -1,0 +1,19 @@
+Checks for row 300 (no data: nothing could be run on the authors' data). 2026-12-10.
+
+Arithmetic on the printed Table 6 values (Commits, weeks 21-30; TXT 1839-1955), by code/05_cumulate.py --paper
+(out/cumulative_printed.csv):
+  Autocomplete 30.2                     -> cumulative 30.2 percent, multiplier 1.302
+  plus Sync Effect 153.2: 30.2 + 153.2  -> 183.4 percent, multiplier 2.834
+  plus Async Effect 60.7: 183.4 + 60.7  -> 244.1 percent, multiplier 3.441
+  Figure 1 prints 3.4x (TXT 141-144); the abstract says 30, 180 and 240 percent (TXT 44).   verdict: consistent
+
+Shape of the outputs against the paper:
+  table6_commits.csv has the rows Autocomplete, Sync Effect, Async Effect and the bins of Table 5 (weeks 1-10,
+  11-20, 21-30) plus week 0 and the two outer indicators of Equation 34; pairs and pair-weeks as in Table OA-6.
+  Pooled pairs are the sum of the stacked tools' units, the identity of Table OA-6: 20,090 + 68,372 + 51,656 =
+  140,118 (Sync, Commits); 62,433 + 51,671 = 114,104 (Async, Commits).            verdict: same layout; sums hold
+  Table 4: matched median weekly commits equal for treated and control; the matching gives equal pre-period
+  commits whenever an eligible control with the same count is free (checked on made-up files, test/RESULT.txt).
+
+Match rule for a future run on the authors' data (plan, L5, to confirm): each cumulative value rounds to the
+printed sums at one decimal (30.2, 183.4, 244.1) and lies within 4 percent of the multiplier (1.302, 2.834, 3.441).
